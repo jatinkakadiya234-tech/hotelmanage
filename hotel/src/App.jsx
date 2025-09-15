@@ -1,15 +1,22 @@
 import './App.css'
 import Header from './Componets/Coman/Header'
+import NeolithIconicHero from './layout/HeroSection'
+import AppRouter from './Routes/AppRouter'
 
 
 function App() {
 
   return (
     <>
+      <AppRouter />
 
 
-      <Header />
-       <main className="pt-20">
+
+      {/* <Header />
+      <NeolithIconicHero />
+
+
+      <main className="pt-20">
         <div className="max-w-4xl mx-auto px-4 py-16">
           <h1 className="text-4xl font-bold text-gray-900 mb-8">NEOLITH Header Demo</h1>
           <div className="space-y-8">
@@ -25,7 +32,7 @@ function App() {
             ))}
           </div>
         </div>
-      </main>
+      </main> */}
 
     </>
   )
