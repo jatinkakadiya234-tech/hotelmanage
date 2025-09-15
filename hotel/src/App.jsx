@@ -1,10 +1,13 @@
 import './App.css'
 import Header from './Componets/Coman/Header'
 
+
 function App() {
 
   return (
     <>
+
+
       <Header />
        <main className="pt-20">
         <div className="max-w-4xl mx-auto px-4 py-16">
@@ -23,6 +26,7 @@ function App() {
           </div>
         </div>
       </main>
+
     </>
   )
 }
